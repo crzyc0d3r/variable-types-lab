@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="458" height="693" viewBox="0 0 458 693" role="img" aria-labelledby="title description">
+  <title id="title">Variable roles in machine learning workflow from Seeded numpy RNG to main.py</title>
+  <desc id="description">Seeded numpy RNG → confounding.py. Seeded numpy RNG → interaction.py. Seeded numpy RNG → stationarity.py. Seeded numpy RNG → lag_leakage.py. confounding.py → main.py printed report. interaction.py → main.py printed report. stationarity.py → main.py printed report. lag_leakage.py → main.py printed report.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-bars" class="glyph"><path d="M7 5v36h36M15 32v-9m11 9V9m11 23V17" stroke-width="4"/></g>
+    <g id="i-code" class="glyph"><path d="M14 12 3 24l11 12m20-24 11 12-11 12M29 6 19 42"/></g>
+    <g id="i-doc" class="glyph"><path d="M10 4h19l9 9v31H10zM28 4v11h10M16 22h15M16 29h15M16 36h9"/></g>
+  </defs>
+  <rect x="1" y="1" width="456" height="691" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M228.29,68.3 C210.22,79.83 189.76,92.89 170.83,104.96" class="edge-bg"/><path d="M228.29,68.3 C210.22,79.83 189.76,92.89 170.83,104.96" class="edge"/><polygon class="arrow" points="172.91,107.91 162.29,110.41 169.03,101.83"/></g>
+    <g class="gray"><path d="M271.29,68.42 C262.19,98.84 246.7,144.45 226.5,181 220.19,192.42 212.3,203.96 204.34,214.55" class="edge-bg"/><path d="M271.29,68.42 C262.19,98.84 246.7,144.45 226.5,181 220.19,192.42 212.3,203.96 204.34,214.55" class="edge"/><polygon class="arrow" points="207.33,216.58 198.16,222.49 201.64,212.15"/></g>
+    <g class="gray"><path d="M286.27,68.31 C293.63,118.61 302.62,216.34 277.5,293.99 273.76,305.55 267.65,316.89 260.84,327.18" class="edge-bg"/><path d="M286.27,68.31 C293.63,118.61 302.62,216.34 277.5,293.99 273.76,305.55 267.65,316.89 260.84,327.18" class="edge"/><polygon class="arrow" points="263.81,329.22 254.9,335.52 257.93,325.04"/></g>
+    <g class="gray"><path d="M295.66,68.47 C323.49,134.71 376.37,286.56 336.5,406.99 332.61,418.75 326.18,430.17 318.99,440.49" class="edge-bg"/><path d="M295.66,68.47 C323.49,134.71 376.37,286.56 336.5,406.99 332.61,418.75 326.18,430.17 318.99,440.49" class="edge"/><polygon class="arrow" points="322.07,442.4 313.01,448.48 316.3,438.07"/></g>
+    <g class="gray"><path d="M78.72,181.16 C69.44,194.28 60.26,210.03 55.5,226 21.78,339.17 60.75,478.14 87.16,551.33" class="edge-bg"/><path d="M78.72,181.16 C69.44,194.28 60.26,210.03 55.5,226 21.78,339.17 60.75,478.14 87.16,551.33" class="edge"/><polygon class="arrow" points="90.53,550.04 90.73,560.95 83.77,552.54"/></g>
+    <g class="gray"><path d="M134.38,294.37 C124.05,307.27 113.89,322.82 108.5,338.99 85.03,409.43 90.97,496.48 98.43,550.63" class="edge-bg"/><path d="M134.38,294.37 C124.05,307.27 113.89,322.82 108.5,338.99 85.03,409.43 90.97,496.48 98.43,550.63" class="edge"/><polygon class="arrow" points="101.99,550.05 99.92,560.76 94.85,551.1"/></g>
+    <g class="gray"><path d="M193.79,407.46 C183.33,420.74 172,436.51 163.5,451.99 146.22,483.43 132.13,521.29 122.41,551.11" class="edge-bg"/><path d="M193.79,407.46 C183.33,420.74 172,436.51 163.5,451.99 146.22,483.43 132.13,521.29 122.41,551.11" class="edge"/><polygon class="arrow" points="125.86,552.14 119.31,560.87 118.99,549.96"/></g>
+    <g class="gray"><path d="M229.04,520.25 C212.13,531.62 192.91,544.55 174.84,556.7" class="edge-bg"/><path d="M229.04,520.25 C212.13,531.62 192.91,544.55 174.84,556.7" class="edge"/><polygon class="arrow" points="176.98,559.61 166.42,562.36 172.96,553.62"/></g>
+    <g class="ink"><rect class="node" x="155" y="0" width="251" height="68" rx="14"/><circle class="well" cx="186" cy="34" r="20"/><use xlink:href="#i-doc" transform="translate(172.8,20.8) scale(.55)"/><text x="301.5" y="40" class="main">Seeded numpy RNG</text></g>
+    <g class="blue"><rect class="node" x="0" y="113" width="213" height="68" rx="14"/><circle class="well" cx="31" cy="147" r="20"/><use xlink:href="#i-code" transform="translate(17.8,133.8) scale(.55)"/><text x="127.5" y="153" class="main">confounding.py</text></g>
+    <g class="blue"><rect class="node" x="68.5" y="225.99" width="196" height="68" rx="14"/><circle class="well" cx="99.5" cy="259.99" r="20"/><use xlink:href="#i-code" transform="translate(86.3,246.79) scale(.55)"/><text x="187.5" y="265.99" class="main">interaction.py</text></g>
+    <g class="blue"><rect class="node" x="122" y="338.99" width="201" height="68" rx="14"/><circle class="well" cx="153" cy="372.99" r="20"/><use xlink:href="#i-code" transform="translate(139.8,359.79) scale(.55)"/><text x="243.5" y="378.99" class="main">stationarity.py</text></g>
+    <g class="blue"><rect class="node" x="176.5" y="451.99" width="204" height="68" rx="14"/><circle class="well" cx="207.5" cy="485.99" r="20"/><use xlink:href="#i-code" transform="translate(194.3,472.79) scale(.55)"/><text x="299.5" y="491.99" class="main">lag_leakage.py</text></g>
+    <g class="ink"><rect class="node" x="8" y="564.99" width="199" height="76" rx="14"/><circle class="well" cx="39" cy="602.99" r="20"/><use xlink:href="#i-bars" transform="translate(25.8,589.79) scale(.55)"/><text x="128.5" y="597.49" class="main">main.py</text><text x="128.5" y="620.49" class="sub">printed report</text></g>
+  </g>
+</svg>
