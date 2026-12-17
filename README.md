@@ -8,7 +8,7 @@ story on its own.
 | Experiment | Variable types demonstrated | The punchline number |
 |------------|-----------------------------|----------------------|
 | `confounding.py` | confounding + control variables | correlation of ~0.9 collapses to ~0 once the confounder is controlled |
-| `interaction.py` | interaction variables | test R² jumps sharply when the `x1*x2` product term is added |
+| `interaction.py` | interaction variables | test R² jumps sharply when the $`x_1x_2`$ product term is added |
 | `stationarity.py` | stationary vs. non-stationary variables | price mean/std drift between halves; returns stay stable |
 | `lag_leakage.py` | lagged vs. leaky variables | lag-1 feature gives an honest R²; the forward-shifted feature scores near-perfectly — the classic leakage red flag |
 
